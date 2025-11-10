@@ -1,3 +1,7 @@
+# Disclaimer
+
+This repository is deprecated and is not maintained anymore. Please use the official tmkms [v0.15.0](https://github.com/iqlusioninc/tmkms/releases/tag/v0.15.0) release. 
+
 # Tendermint KMS 🔐
 
 [![Crate][crate-image]][crate-link]
